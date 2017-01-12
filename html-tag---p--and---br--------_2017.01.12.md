@@ -6,7 +6,8 @@
 To break lines<br>in a text,<br>use the br element.
 </p>
 
-<h1>↑<h1>
+<h1>↑</h1>
+
 </body>
 </html>
 
